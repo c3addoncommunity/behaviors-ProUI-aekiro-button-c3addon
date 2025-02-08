@@ -1,15 +1,13 @@
 "use strict";
 
 {
-	const SDK = globalThis.SDK;
-	
-	const BEHAVIOR_CLASS = SDK.Behaviors.aekiro_button;
+    const SDK = globalThis.SDK;
 
-	BEHAVIOR_CLASS.Type = class aekiro_buttonType extends SDK.IBehaviorTypeBase
-	{
-		constructor(sdkPlugin, iBehaviorType)
-		{
-			super(sdkPlugin, iBehaviorType);
-		}
-	};
+    const BEHAVIOR_CLASS = SDK.Behaviors.aekiro_button;
+
+    BEHAVIOR_CLASS.Type = class aekiro_buttonType extends SDK.IBehaviorTypeBase {
+        constructor(sdkPlugin, iBehaviorType) {
+            super(sdkPlugin, iBehaviorType);
+        }
+    };
 }
